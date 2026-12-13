@@ -24,7 +24,7 @@ Oh, and also tic tac toe is now 100% complete! [check out the code to Tic Tac To
 ***
 Rex:  
 Rex is a singer now.  He is singing constantly.  Everything from ‘twinkle twinkle” to abc’s to monkeys on the bed to little rabbit foo foo to patty cake to old town road.  He is just always singing:
-<video src="https://maniginam.github.io/apprenticeship/pics&vids/oldTownRoad.mov" width="320" height="400" controls></video>
+<video src="https://pub-537a42810a2447ebac8091eaa8dc3c6c.r2.dev/oldTownRoad.mov" width="320" height="400" controls></video>
 
 
 Then lately, he’s been asking for a ‘dinotruck’ from the show DinoTrux (super clever and creative show by dreamworks on Netflix about (surprise!) dinosaur trucks.  But seriously, these dinotrux are super creative, and the reptools are, well i want a rep tool!  I’ve been very impressed with this show.

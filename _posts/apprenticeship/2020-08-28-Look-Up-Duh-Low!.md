@@ -31,7 +31,7 @@ Hurricane Babies:
 ***
 Rex:  
 Look up duh-low!!!!  He says as a truck launches off a ramp, which is the bed of a dump truck, and flies through the air over on lookers “duh-low” (below). 
-<video src="https://maniginam.github.io/apprenticeship/pics&vids/LookUpDuhLow.mp4" width="320" height="400" controls></video>
+<video src="https://pub-537a42810a2447ebac8091eaa8dc3c6c.r2.dev/LookUpDuhLow.mp4" width="320" height="400" controls></video>
 
 Leo:  
 Whenever the door to outside opens, Leo stops whatever he is doing and makes a run for it.  Hence the hurricane showers yesterday...  

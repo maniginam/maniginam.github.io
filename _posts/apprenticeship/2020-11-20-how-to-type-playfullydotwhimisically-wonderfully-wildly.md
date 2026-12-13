@@ -23,7 +23,7 @@ Rex has been asking for breakfast at the table recently.  It used to be that eve
 
 After which, he’s been super pleasant all week with getting ready for school.  Every morning, we play “can you get your head in this hole” (being the head hole of his t-shirt) and can you get your foot in the sock?  He finds these games hysterical! Of course I also move the items out from under him a lot to play along and make it harder, and he laughs and laughs.  
 
-<video src="https://maniginam.github.io/apprenticeship/pics&vids/oldMcDonald.mov" width="320" height="400" controls></video>
+<video src="https://pub-537a42810a2447ebac8091eaa8dc3c6c.r2.dev/oldMcDonald.mov" width="320" height="400" controls></video>
 
 
 Leo:  

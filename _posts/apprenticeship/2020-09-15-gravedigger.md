@@ -29,4 +29,4 @@ Leo has also begun to think monster trucks are awesome.  These days, he can freq
 
 Leo has also become a master at saying “hi” & “bye”.  
 
-<video src="https://maniginam.github.io/apprenticeship/pics&vids/LeoSaysHi.mp4" alt="Leo Says Hi!" width="320" height="400" controls></video>
+<video src="https://pub-537a42810a2447ebac8091eaa8dc3c6c.r2.dev/LeoSaysHi.mp4" alt="Leo Says Hi!" width="320" height="400" controls></video>

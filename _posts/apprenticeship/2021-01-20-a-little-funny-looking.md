@@ -28,4 +28,4 @@ fortunate for that and super excited!  yay!
 ta-ta for now
 
 Oh, but first, here's Leo doing a daily task for probably about 30 minutes (this is actually Rex's job, but Leo does it really well):
-<video src="https://maniginam.github.io/apprenticeship/pics&vids/LeoFeedsTails.mov" width="320" height="400" controls></video>
+<video src="https://pub-537a42810a2447ebac8091eaa8dc3c6c.r2.dev/LeoFeedsTails.mov" width="320" height="400" controls></video>
