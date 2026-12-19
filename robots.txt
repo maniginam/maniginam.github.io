@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maniginam.com/sitemap.xml
+Sitemap: https://maniginam.github.io/sitemap.xml

@@ -1,5 +1,5 @@
 name: Gina Martiny
-url: https://maniginam.com
+url: https://maniginam.github.io
 markdown: kramdown
 tags: ["apprenticeship", "blog"]
 permalink: /:categories/:year/:month/:day/:title.html
